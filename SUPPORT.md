@@ -2,6 +2,8 @@
 
 This page explains where to ask for help and where to report issues.
 
+Public contact: [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me)
+
 ## Questions and Usage Help
 
 For general questions, setup help, deployment problems, and usage discussions, use GitHub Issues.
@@ -9,7 +11,7 @@ For general questions, setup help, deployment problems, and usage discussions, u
 Before opening an issue:
 
 - Check the README and existing issues
-- Include the OpenAnalytics commit you are using
+- Include the Alfred Analytics commit you are using
 - Include your Every App gateway version and relevant Cloudflare environment details
 - Include logs or screenshots when they help explain the problem
 

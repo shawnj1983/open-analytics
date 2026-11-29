@@ -14,7 +14,7 @@ function baseMessage(
     type: input.type,
     severity: input.severity ?? "info",
     requiresAttention: input.requiresAttention ?? false,
-    title: input.title ?? "OpenAnalytics notification",
+    title: input.title ?? "Alfred Analytics notification",
     summary: input.summary ?? "Preview notification",
     bodyText: input.bodyText ?? "Preview notification body.",
     bodyHtml: "",

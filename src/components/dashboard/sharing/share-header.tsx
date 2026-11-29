@@ -68,7 +68,7 @@ export function ShareHeader({
         >
           <Image
             src="/favicon.svg"
-            alt="OpenAnalytics"
+            alt={messages.appName}
             width={192}
             height={192}
             className="size-5 shrink-0"

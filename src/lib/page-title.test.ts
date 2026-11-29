@@ -8,11 +8,11 @@ describe("dashboardPageTitle", () => {
       dashboardPageTitle("All sites", {
         teamContext: { activeTeam: { name: "org_8f3k2" } },
       }),
-    ).toBe("All sites · OpenAnalytics");
+    ).toBe("All sites · Alfred Analytics");
     expect(
       dashboardPageTitle("Overview", {
         siteContext: { activeSite: { name: "Docs" } },
       }),
-    ).toBe("Overview · Docs · OpenAnalytics");
+    ).toBe("Overview · Docs · Alfred Analytics");
   });
 });

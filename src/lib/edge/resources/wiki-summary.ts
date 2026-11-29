@@ -11,7 +11,7 @@ const WIKI_LANGUAGE = "en";
 const CACHE_CONTROL_HEADER =
   "public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800";
 const WIKIMEDIA_USER_AGENT =
-  "OpenAnalytics/1.0 (+https://github.com/every-app/open-analytics)";
+  "AlfredAnalytics/1.0 (+https://github.com/every-app/open-analytics)";
 const CACHE_HEADERS = { "cache-control": CACHE_CONTROL_HEADER };
 interface WikidataTerm {
   value?: string;

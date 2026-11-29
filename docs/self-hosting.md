@@ -1,4 +1,4 @@
-# Self-hosting OpenAnalytics
+# Self-hosting Alfred Analytics
 
 ## How it fits the gateway
 
@@ -22,10 +22,10 @@ Everything else needs a signed-in member of the organization or a personal acces
 
 ## Deploy
 
-You need a running Every App gateway, from a checkout of [every-app/every-app](https://github.com/every-app/every-app) on a Cloudflare account with Workers Paid. Two commands from that checkout put OpenAnalytics on it:
+You need a running Every App gateway, from a checkout of [every-app/every-app](https://github.com/every-app/every-app) on a Cloudflare account with Workers Paid. Two commands from that checkout put Alfred Analytics on it:
 
 ```bash
-pnpm everyapp install https://github.com/every-app/open-analytics
+pnpm everyapp install https://github.com/shawnj1983/open-analytics
 pnpm everyapp configure analytics
 ```
 

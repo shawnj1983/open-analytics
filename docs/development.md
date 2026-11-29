@@ -1,4 +1,4 @@
-# Developing OpenAnalytics
+# Developing Alfred Analytics
 
 Contributors work from a clone of this repository. It needs Node.js 22.18 or newer and pnpm 10; the Every App SDK and CLI it builds with are the published packages `@every-app/sdk` and `everyapp`, pinned to one exact version in `package.json`, so it installs and runs on its own:
 

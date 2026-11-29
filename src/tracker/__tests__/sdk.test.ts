@@ -260,7 +260,7 @@ describe("Tracker Browser SDK Integration Suite", () => {
 
     setRuntimeConfig({ ignoreDoNotTrack: false });
     expect(() => new Function(prebuiltSdk)()).toThrow(
-      "OpenAnalytics: Do Not Track enabled",
+      "Alfred Analytics: Do Not Track enabled",
     );
   });
 
@@ -274,7 +274,7 @@ describe("Tracker Browser SDK Integration Suite", () => {
 
     // Asset the loader crashes safely during bootstrap, preventing invalid script mounts
     await expect(import("../sdk")).rejects.toThrow(
-      "OpenAnalytics: script element not found",
+      "Alfred Analytics: script element not found",
     );
   });
 
@@ -286,7 +286,7 @@ describe("Tracker Browser SDK Integration Suite", () => {
     });
 
     await expect(import("../sdk")).rejects.toThrow(
-      "OpenAnalytics: script element not found",
+      "Alfred Analytics: script element not found",
     );
   });
 
@@ -321,7 +321,7 @@ describe("Tracker Browser SDK Integration Suite", () => {
 
     await expect(
       importConfiguredSdk({ ignoreDoNotTrack: false }),
-    ).rejects.toThrow("OpenAnalytics: Do Not Track enabled");
+    ).rejects.toThrow("Alfred Analytics: Do Not Track enabled");
     expect(fetchSpy).not.toHaveBeenCalled();
   });
 
@@ -407,7 +407,7 @@ describe("Tracker Browser SDK Integration Suite", () => {
     // Re-import to simulate duplicate script tag — install key is still on window
     vi.resetModules();
     await expect(import("../sdk")).rejects.toThrow(
-      "OpenAnalytics: already installed",
+      "Alfred Analytics: already installed",
     );
   });
 
@@ -908,7 +908,7 @@ describe("Tracker Browser SDK Integration Suite", () => {
     api.track("debug_event", { key: "val" });
 
     expect(logSpy).toHaveBeenCalledWith(
-      "[OpenAnalytics]",
+      "[Alfred Analytics]",
       "track:",
       JSON.stringify("debug_event"),
       expect.any(String),
@@ -1290,7 +1290,7 @@ describe("Tracker Browser SDK Integration Suite", () => {
 
     await expect(
       importConfiguredSdk({ ignoreDoNotTrack: false }),
-    ).rejects.toThrow("OpenAnalytics: Do Not Track enabled");
+    ).rejects.toThrow("Alfred Analytics: Do Not Track enabled");
   });
 
   it("should not register outbound link listener when outbound auto-track is disabled", async () => {
@@ -1606,7 +1606,7 @@ describe("Tracker Browser SDK Integration Suite", () => {
     expect(bodies[1].navigation).toBeUndefined();
     expect(bodies[1].previousVisitId).toBeUndefined();
     expect(logSpy).toHaveBeenCalledWith(
-      "[OpenAnalytics]",
+      "[Alfred Analytics]",
       "pageview:",
       "/flushed-route",
     );
@@ -1915,7 +1915,7 @@ describe("Tracker Browser SDK Integration Suite", () => {
     api.track("debug-no-data");
 
     expect(logSpy).toHaveBeenCalledWith(
-      "[OpenAnalytics]",
+      "[Alfred Analytics]",
       "track:",
       JSON.stringify("debug-no-data"),
       JSON.stringify({}),
