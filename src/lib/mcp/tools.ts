@@ -1,5 +1,5 @@
 /**
- * OpenAnalytics' agent tools. The Every App gateway snapshots this catalog
+ * Alfred Analytics' agent tools. The Every App gateway snapshots this catalog
  * at deploy and serves it to MCP clients at `https://<app-host>/mcp` and next
  * to other apps' tools at the gateway's own `/mcp`; the app never speaks MCP.
  *
@@ -763,6 +763,6 @@ export const tools = defineTools(
   },
   {
     instructions:
-      "OpenAnalytics: privacy-friendly web analytics for the organization's sites. Call list_sites first; every site tool takes its site_id. Times default to the last 7 days. A filter is conditions joined by AND, as the filter argument describes. Every member reads every site; only the organization's owners and admins can create, change, share or delete sites, goals and funnels, and a member's call to those tools is refused. Deleting a site, funnel or goal can't be undone, and public sharing opens a site's dashboards to anyone with the link: confirm with the person before calling those tools.",
+      "Alfred Analytics: privacy-friendly web analytics for the organization's sites. Call list_sites first; every site tool takes its site_id. Times default to the last 7 days. A filter is conditions joined by AND, as the filter argument describes. Every member reads every site; only the organization's owners and admins can create, change, share or delete sites, goals and funnels, and a member's call to those tools is refused. Deleting a site, funnel or goal can't be undone, and public sharing opens a site's dashboards to anyone with the link: confirm with the person before calling those tools.",
   },
 );

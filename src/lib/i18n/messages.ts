@@ -1117,7 +1117,7 @@ export interface AppMessages {
 }
 
 const enMessages = {
-  appName: "OpenAnalytics",
+  appName: "Alfred Analytics",
   navigation: {
     overview: "Overview",
     realtime: "Real-time",
@@ -2011,7 +2011,7 @@ const enMessages = {
     aiClientsTitle: "AI clients",
     aiClientsLabel: "Connect an AI client",
     aiClientsDescription:
-      "Add this address to Claude, ChatGPT or Claude Code once. It signs you in through Every App and covers every app you can open, OpenAnalytics included.",
+      "Add this address to Claude, ChatGPT or Claude Code once. It signs you in through Every App and covers every app you can open, Alfred Analytics included.",
     aiClientsDocs: "How to connect",
   },
   notificationCenter: {
@@ -2046,7 +2046,7 @@ const enMessages = {
   },
   notificationEmail: {
     common: {
-      brand: "OpenAnalytics",
+      brand: "Alfred Analytics",
       date: "Date",
       coreMetrics: "Core metrics",
       topPages: "Top pages",
@@ -2063,7 +2063,8 @@ const enMessages = {
       change: "Change",
       noPageData: "No page data yet.",
       noReferrerData: "No referrer data yet.",
-      footer: "This email was sent by the OpenAnalytics notification system.",
+      footer:
+        "This email was sent by the Alfred Analytics notification system.",
       severity: {
         info: "Info",
         success: "Success",
@@ -2115,7 +2116,7 @@ const enMessages = {
     notFoundDescription:
       "The address may be incorrect, or the page may have moved.",
     errorTitle: "Something went wrong",
-    errorDescription: "OpenAnalytics couldn't complete this request.",
+    errorDescription: "Alfred Analytics couldn't complete this request.",
     homeAction: "Return home",
     reportAction: "Report on GitHub",
   },

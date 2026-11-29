@@ -1,8 +1,10 @@
-# OpenAnalytics
+# Alfred Analytics
 
 > **Web analytics on your own Cloudflare account. No cookies.**
 >
-> Add a 3 KB tag to a site and see its pages, sources, campaigns, goals and funnels, with a live view. It stores no IP addresses or user agents, and location only down to the city.
+> An Alfred Automations Hub product. Add a 3 KB tag to a site and see its pages, sources, campaigns, goals and funnels, with a live view. It stores no IP addresses or user agents, and location only down to the city.
+>
+> Public contact: [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me)
 
 ## Features
 
@@ -26,7 +28,7 @@
 ## Install on EveryApp
 
 ```bash
-pnpm everyapp install https://github.com/every-app/open-analytics
+pnpm everyapp install https://github.com/shawnj1983/open-analytics
 pnpm everyapp configure analytics
 ```
 
@@ -36,4 +38,4 @@ Development: [docs/development.md](docs/development.md). Self-hosting: [docs/sel
 
 ## Thanks
 
-OpenAnalytics is a fork of [InsightFlare](https://github.com/RavelloH/InsightFlare) by [RavelloH](https://github.com/RavelloH) (MIT). Thank you for building it. The original copyright and license are kept in [LICENSE](LICENSE).
+Alfred Analytics is a fork of [OpenAnalytics](https://github.com/every-app/open-analytics) (MIT), which is a fork of [InsightFlare](https://github.com/RavelloH/InsightFlare) (MIT). The original copyright notice and license are kept in [LICENSE](LICENSE). See [NOTICE](NOTICE).
