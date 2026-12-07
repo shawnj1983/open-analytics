@@ -30,7 +30,7 @@ function fallbackRenderedEmail(message: NotificationMessage) {
     text:
       message.bodyText ||
       message.summary ||
-      "You have a new OpenAnalytics notification.",
+      "You have a new Alfred Analytics notification.",
     html: message.bodyHtml || undefined,
   };
 }

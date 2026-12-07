@@ -1,12 +1,12 @@
-# Contributing to OpenAnalytics
+# Contributing to Alfred Analytics
 
-Thanks for taking the time to improve OpenAnalytics.
+Thanks for taking the time to improve Alfred Analytics.
 
 This project is still early, so the most useful contributions are focused bug fixes, tests, documentation improvements, and small feature changes that are easy to review.
 
 ## Development Setup
 
-OpenAnalytics uses Node.js 22.18 or newer and pnpm 10; run the checks below on Node 24, as CI does. The Every App SDK and CLI are published packages pinned in `package.json`, so a clone of this repository installs on its own (see the README's [Development](README.md#development) section).
+Alfred Analytics uses Node.js 22.18 or newer and pnpm 10; run the checks below on Node 24, as CI does. The Every App SDK and CLI are published packages pinned in `package.json`, so a clone of this repository installs on its own (see the README's [Development](README.md#development) section).
 
 ```bash
 pnpm install --frozen-lockfile

@@ -1,6 +1,6 @@
 {
-  "name": "OpenAnalytics",
-  "short_name": "OpenAnalytics",
+  "name": "Alfred Analytics",
+  "short_name": "Alfred",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
