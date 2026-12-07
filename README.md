@@ -4,7 +4,7 @@
 >
 > An Alfred Automations Hub product. Add a 3 KB tag to a site and see its pages, sources, campaigns, goals and funnels, with a live view. It stores no IP addresses or user agents, and location only down to the city.
 >
-> Public contact: [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me)
+> Public contact: [alfredaihub@proton.me](mailto:alfredaihub@proton.me)
 
 ## Features
 

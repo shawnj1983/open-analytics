@@ -2,7 +2,7 @@
 
 This page explains where to ask for help and where to report issues.
 
-Public contact: [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me)
+Public contact: [alfredaihub@proton.me](mailto:alfredaihub@proton.me)
 
 ## Questions and Usage Help
 

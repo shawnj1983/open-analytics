@@ -26,7 +26,7 @@ Unacceptable behavior includes:
 
 Maintainers may edit, hide, or remove comments, close issues or pull requests, or restrict participation when behavior is harmful to the project.
 
-To report a conduct issue privately, email [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me).
+To report a conduct issue privately, email [alfredaihub@proton.me](mailto:alfredaihub@proton.me).
 
 Reports should include relevant links, screenshots, and context when possible.
 

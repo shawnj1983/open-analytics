@@ -12,7 +12,7 @@ Use the latest release or the latest `main` branch unless a release note says ot
 
 Please do not report security vulnerabilities in public GitHub issues.
 
-Report them privately by email to [alfredautomationhub.me@proton.me](mailto:alfredautomationhub.me@proton.me).
+Report them privately by email to [alfredaihub@proton.me](mailto:alfredaihub@proton.me).
 
 Include as much detail as possible:
 
